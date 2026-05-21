@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Creative Agency</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+        color: #111;
+      }
+
+      .container {
+        width: 90%;
+        margin: auto;
+      }
+
+      .brand {
+        color: #f0c22d;
+        font-size: 3rem;
+        font-weight: bold;
+        font-style: italic;
+        margin-top: 20px;
+      }
+
+      h1 {
+        font-size: 60px;
+        line-height: 1.1;
+        margin: 20px 0;
+      }
+
+      .highlight {
+        color: #3fadd9;
+      }
+
+      .waterfalls {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 40px;
+        gap: 30px;
+      }
+
+      .waterfall,
+      .mountain {
+        display: flex;
+        gap: 20px;
+        align-items: flex-start;
+        flex: 1;
+      }
+
+      .waterfall img,
+      .mountain img {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+
+      .text h3 {
+        margin: 0;
+        font-size: 20px;
+      }
+
+      .text p {
+        font-size: 14px;
+        color: #050505;
+        margin-top: 10px;
+      }
+
+      footer {
+        text-align: right;
+        padding: 20px;
+        font-size: 14px;
+        color: #050505;
+      }
+
+      @media (max-width: 600px) {
+        h1 {
+          font-size: 40px;
+        }
+
+        .waterfalls {
+          flex-direction: column;
+        }
+
+        .waterfall,
+        .mountain {
+          flex-direction: column;
+        }
+
+        .waterfall img,
+        .mountain img {
+          width: 200px;
+          max-width: 100%;
+          height: 140px;
+          object-fit: cover;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="brand">Switzerland.com</div>
+
+      <h1>
+        Explore the <span class="highlight">Beauty</span><br />
+        of Switzerland
+      </h1>
+
+      <div class="waterfalls">
+        <div class="waterfall">
+          <img src="swissluvv.jpg" alt="swissluvv" />
+          <div class="text">
+            <h3>Swiss Mountain Waterfall</h3>
+            <p>
+              The waterfall flowing through this Swiss Alpine village reflects a sense of authentic and calming natural beauty. Surrounded by towering green mountains and a peaceful village atmosphere, this scenery creates a
+              harmonious view that delights the eyes and soothes the mind
+            </p>
+          </div>
+        </div>
+
+        <div class="mountain">
+          <img src="switzerland.jpeg" alt="switzerland" />
+          <div class="text">
+            <h3>Journey Through the Alps</h3>
+            <p>
+              A journey through the Alps becomes a symbol of beauty and tranquility, as the train moves gently through green valleys and majestic mountains, offering breathtaking natural scenery that delights every eye that
+              beholds it.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>Explore. Nature. Peace</footer>
+  </body>
+</html>
